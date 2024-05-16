@@ -61,9 +61,6 @@
 
 ```
 
-Un proyecto puede constar de varias competencias de un mismo profesional...
-
-
 ---
 # Entity Relationship Diagram
 ```mermaid
@@ -96,7 +93,7 @@ erDiagram
         String cif
     }
 ```
-
+---
 # Iteraciones de código
 
 | Versión del proyecto | Commit | Estado | Detalle |

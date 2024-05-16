@@ -91,3 +91,9 @@ public class Competence {
     // Constructor, getters y setters
 }
 ````
+
+Sí, la entidad Competence ya tiene una relación con Project a través de la propiedad competence en la entidad Project. La configuración que proporcioné en la entidad Project establece una relación ManyToOne con Competence, lo que significa que un proyecto está asociado con una sola competencia.
+
+No necesitas realizar ninguna implementación adicional en la entidad Competence para manejar esta relación. Lo que hicimos fue establecer una relación desde Project hacia Competence, lo que permite que cada proyecto tenga una competencia asociada a él. La relación inversa, es decir, desde Competence hacia Project, ya está establecida mediante la relación entre Professional y Competence (Professional tiene muchas Competence).
+
+Entonces, simplemente asegúrate de que la entidad Competence tenga la propiedad projectId que se está utilizando en la relación con Project como una clave externa. Esto asegurará que la relación entre Project y Competence se establezca correctamente en la base de datos.

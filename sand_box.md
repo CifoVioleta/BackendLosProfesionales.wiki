@@ -1,4 +1,5 @@
 ## Project
+```
 import javax.persistence.*;
 
 @Entity
@@ -28,9 +29,10 @@ public class Project {
 
     // Constructor, getters y setters
 }
+```
 
 ## Employer
-
+````
 import javax.persistence.*;
 import java.util.List;
 
@@ -66,8 +68,9 @@ public class Professional {
 
     // Constructor, getters y setters
 }
-
+````
 ## Competence 
+````
 import javax.persistence.*;
 import java.util.List;
 
@@ -87,4 +90,4 @@ public class Competence {
 
     // Constructor, getters y setters
 }
-
+````

@@ -81,10 +81,11 @@ erDiagram
     PROFESSIONAL ||--o{ PROJECT : execute
     PROJECT {
         String project_id PK
-        String employer_dniNif FK
-        String professional_dniNif FK
+        String employer_id FK
+        Competence competence
+        String professional_id FK
         String projectState
-        ObjectLiteral[] projectDates
+        Long[] projectDates
     }
     EMPLOYER ||--o{ PROJECT : requests 
     EMPLOYER{
